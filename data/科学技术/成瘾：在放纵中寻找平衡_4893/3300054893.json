@@ -12,19 +12,19 @@
     "isbn": "9787513350068",
     "wordCount": 0,
     "newRating": 783,
-    "newRatingCount": 4060,
+    "newRatingCount": 4059,
     "newRatingDetail": {
-      "good": 3111,
+      "good": 3110,
       "fair": 799,
       "poor": 150,
-      "recent": 27,
-      "deepV": 1153,
+      "recent": 25,
+      "deepV": 1152,
       "myRating": "",
       "title": "值得一读"
     },
     "appLink": "weread://reading?bId=3300054893",
     "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230",
-    "lastSync": "2026-12-01T07:27:15Z",
+    "lastSync": "2026-12-02T14:14:36Z",
     "readingProgress": "15%",
     "readingTime": "0分钟",
     "finishedDate": "",
@@ -482,7 +482,7 @@
       "chapterUid": 7,
       "range": "9749-9814",
       "markText": "成瘾的最大风险因素之一是成瘾物质容易获取。当某一种东西更容易获得时，我们也更有可能使用这种东西。在使用的过程中，我们很可能会上瘾。",
-      "totalCount": 2814,
+      "totalCount": 2828,
       "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=7&rangeStart=9749&rangeEnd=9814",
       "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=7&rangeStart=9749&rangeEnd=9814"
     },
@@ -500,7 +500,7 @@
       "chapterUid": 9,
       "range": "12671-12715",
       "markText": "如果我们长时间反复接受愉悦的刺激，那么我们忍受痛苦的能力就会降低，快乐的门槛也随之提高。",
-      "totalCount": 2534,
+      "totalCount": 2520,
       "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=9&rangeStart=12671&rangeEnd=12715",
       "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=9&rangeStart=12671&rangeEnd=12715"
     },
@@ -554,7 +554,7 @@
       "chapterUid": 8,
       "range": "4444-4521",
       "markText": "但我担心，他们的童年被过度净化，甚至达到了病态的程度，在一个相当于软壁病房的环境中抚养孩子，孩子不会受伤害，但与此同时，他们也无法为步入这个世界做好准备。",
-      "totalCount": 1836,
+      "totalCount": 1853,
       "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=8&rangeStart=4444&rangeEnd=4521",
       "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=8&rangeStart=4444&rangeEnd=4521"
     },
@@ -599,7 +599,7 @@
       "chapterUid": 8,
       "range": "9782-9836",
       "markText": "我们总会做点儿什么将注意力从自己身上移开。然而，所有这些试图让自己远离痛苦的努力似乎只会让我们变得更加痛苦。",
-      "totalCount": 1573,
+      "totalCount": 1586,
       "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=8&rangeStart=9782&rangeEnd=9836",
       "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=8&rangeStart=9782&rangeEnd=9836"
     },
@@ -613,6 +613,15 @@
       "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=4&rangeStart=1124&rangeEnd=1207"
     },
     {
+      "bookmarkId": "3300054893_7_8061-8119",
+      "chapterUid": 7,
+      "range": "8061-8119",
+      "markText": "广义的“成瘾”是指，尽管对自己和/或他人有害，但仍然持续且强迫自己消费某种东西或做出某种行为（如赌博、游戏、性爱）。",
+      "totalCount": 1430,
+      "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=7&rangeStart=8061&rangeEnd=8119",
+      "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=7&rangeStart=8061&rangeEnd=8119"
+    },
+    {
       "bookmarkId": "3300054893_15_2726-2791",
       "chapterUid": 15,
       "range": "2726-2791",
@@ -620,15 +629,6 @@
       "totalCount": 1422,
       "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=15&rangeStart=2726&rangeEnd=2791",
       "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=15&rangeStart=2726&rangeEnd=2791"
-    },
-    {
-      "bookmarkId": "3300054893_7_8061-8119",
-      "chapterUid": 7,
-      "range": "8061-8119",
-      "markText": "广义的“成瘾”是指，尽管对自己和/或他人有害，但仍然持续且强迫自己消费某种东西或做出某种行为（如赌博、游戏、性爱）。",
-      "totalCount": 1420,
-      "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=7&rangeStart=8061&rangeEnd=8119",
-      "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=7&rangeStart=8061&rangeEnd=8119"
     },
     {
       "bookmarkId": "3300054893_9_4523-4578",

@@ -12,7 +12,7 @@ cover: "https://res.weread.qq.com/wrepub/CB_7v9CBPC930ur6i56gp5BhEE0_parsecover"
 wordCount: 0
 newRating: 0
 newRatingCount: 0
-lastSync: "2026-12-01T07:26:39Z"
+lastSync: "2026-12-02T14:13:58Z"
 readingProgress: "21%"
 readingTime: "0分钟"
 finishedDate: ""
