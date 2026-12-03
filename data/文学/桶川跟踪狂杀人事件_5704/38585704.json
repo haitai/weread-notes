@@ -12,26 +12,28 @@
     "isbn": "9787220118906",
     "wordCount": 0,
     "newRating": 903,
-    "newRatingCount": 15064,
+    "newRatingCount": 15071,
     "newRatingDetail": {
-      "good": 13881,
-      "fair": 1026,
+      "good": 13887,
+      "fair": 1027,
       "poor": 157,
-      "recent": 127,
-      "deepV": 2234,
+      "recent": 130,
+      "deepV": 2237,
       "myRating": "",
       "title": "神作"
     },
     "appLink": "weread://reading?bId=38585704",
     "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355",
-    "lastSync": "2026-12-02T14:52:20Z",
+    "lastSync": "2026-12-03T18:33:31Z",
     "readingProgress": "12%",
     "readingTime": "0分钟",
     "finishedDate": "",
     "noteCount": 1,
     "reviewCount": 0,
     "bookmarkCount": 0,
-    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5"
+    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5",
+    "coverDownloaded": true,
+    "localCover": "data/文学/桶川跟踪狂杀人事件_5704/38585704.jpg"
   },
   "chapters": [
     {
@@ -308,7 +310,7 @@
       "chapterUid": 47,
       "range": "23618-23759",
       "markText": "我现在七岁。 二〇〇一年的我，变成了什么样子？ 我变成一个很棒的女生了吗？我有男朋友了吗？ 我好期待。",
-      "totalCount": 7614,
+      "totalCount": 7650,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=47&rangeStart=23618&rangeEnd=23759",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=47&rangeStart=23618&rangeEnd=23759"
     },
@@ -344,7 +346,7 @@
       "chapterUid": 34,
       "range": "1871-1933",
       "markText": "诗织的命案发生后刚好第三年的秋天，我的女儿过世了。一场突来的事故结束了她的一生。我在工作中接到消息，甚至无法见死去的她一面。",
-      "totalCount": 4858,
+      "totalCount": 4872,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=34&rangeStart=1871&rangeEnd=1933",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=34&rangeStart=1871&rangeEnd=1933"
     },
@@ -362,7 +364,7 @@
       "chapterUid": 39,
       "range": "16482-16541",
       "markText": "“收了人家那么多礼物，才说要分手，做男人的怎么会不生气？你自己不是也拿到一堆好处了？这种男女问题，警察是不能插手的。”",
-      "totalCount": 4300,
+      "totalCount": 4310,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=39&rangeStart=16482&rangeEnd=16541",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=39&rangeStart=16482&rangeEnd=16541"
     },
@@ -371,7 +373,7 @@
       "chapterUid": 34,
       "range": "2454-2481",
       "markText": "我为小女取的名字、往后再也无法呼唤的名字，叫作清水梓。",
-      "totalCount": 4230,
+      "totalCount": 4248,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=34&rangeStart=2454&rangeEnd=2481",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=34&rangeStart=2454&rangeEnd=2481"
     },
@@ -425,7 +427,7 @@
       "chapterUid": 39,
       "range": "20176-20228",
       "markText": "次日二十四日，父亲急忙带着信件去警署求助，然而负责的刑警却只是笑着说：“这纸质很不错呢，做得很用心嘛。”",
-      "totalCount": 3289,
+      "totalCount": 3300,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=39&rangeStart=20176&rangeEnd=20228",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=39&rangeStart=20176&rangeEnd=20228"
     },
@@ -434,7 +436,7 @@
       "chapterUid": 21,
       "range": "774-800",
       "markText": "新闻上报道的全是扭曲的被害人形象，调查本身则触礁了。",
-      "totalCount": 3276,
+      "totalCount": 3290,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=21&rangeStart=774&rangeEnd=800",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=21&rangeStart=774&rangeEnd=800"
     },
@@ -470,7 +472,7 @@
       "chapterUid": 47,
       "range": "23425-23510",
       "markText": "案发后一年的时候，诗织的父母收到了一张明信片。寄件人是诗织，无人预期的诗织来信。那是十六年前，年幼的诗织与家人一同参加筑波科学万国博览会时，在那里写给未来的自己的明信片。",
-      "totalCount": 2844,
+      "totalCount": 2862,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=47&rangeStart=23425&rangeEnd=23510",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=47&rangeStart=23425&rangeEnd=23510"
     }
