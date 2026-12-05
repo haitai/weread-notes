@@ -12,26 +12,28 @@
     "isbn": "9787220118906",
     "wordCount": 0,
     "newRating": 903,
-    "newRatingCount": 15075,
+    "newRatingCount": 15079,
     "newRatingDetail": {
-      "good": 13889,
+      "good": 13893,
       "fair": 1029,
       "poor": 157,
-      "recent": 130,
+      "recent": 128,
       "deepV": 2241,
       "myRating": "",
       "title": "神作"
     },
     "appLink": "weread://reading?bId=38585704",
     "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355",
-    "lastSync": "2026-12-05T00:36:47Z",
+    "lastSync": "2026-12-05T22:53:43Z",
     "readingProgress": "12%",
     "readingTime": "0分钟",
     "finishedDate": "",
     "noteCount": 1,
     "reviewCount": 0,
     "bookmarkCount": 0,
-    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5"
+    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5",
+    "coverDownloaded": true,
+    "localCover": "data/文学/桶川跟踪狂杀人事件_5704/38585704.jpg"
   },
   "chapters": [
     {
@@ -326,7 +328,7 @@
       "chapterUid": 38,
       "range": "3083-3165",
       "markText": "是要现在享乐，事后付出可怕的代价，还是立刻工作，分期处理掉麻烦？多欢乐的选择题啊。我是个劳碌命，没有选择的余地。",
-      "totalCount": 5814,
+      "totalCount": 5796,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=38&rangeStart=3083&rangeEnd=3165",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=38&rangeStart=3083&rangeEnd=3165"
     },
@@ -443,7 +445,7 @@
       "chapterUid": 21,
       "range": "1977-2062",
       "markText": "被害人诗织看不到今年春天的樱花，也听不到夏季的蝉鸣。往后都再也看不到、听不到了。同龄女性应该会在往后经历恋爱、结婚、生子等充满各种喜悦的人生，她的人生却在那个秋天结束了。",
-      "totalCount": 3196,
+      "totalCount": 3213,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=21&rangeStart=1977&rangeEnd=2062",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=21&rangeStart=1977&rangeEnd=2062"
     },
