@@ -12,10 +12,10 @@
     "isbn": "",
     "wordCount": 0,
     "newRating": 939,
-    "newRatingCount": 1276,
+    "newRatingCount": 1275,
     "newRatingDetail": {
       "good": 1203,
-      "fair": 60,
+      "fair": 59,
       "poor": 13,
       "recent": 25,
       "deepV": 478,
@@ -24,14 +24,16 @@
     },
     "appLink": "weread://reading?bId=35679932",
     "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb",
-    "lastSync": "2026-12-05T23:48:35Z",
+    "lastSync": "2026-12-06T23:00:13Z",
     "readingProgress": "3%",
     "readingTime": "0分钟",
     "finishedDate": "",
     "noteCount": 1,
     "reviewCount": 0,
     "bookmarkCount": 0,
-    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5"
+    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5",
+    "coverDownloaded": true,
+    "localCover": "data/精品小说/“科幻之父”威尔斯经典三部曲（果麦经典）_9932/35679932.jpg"
   },
   "chapters": [
     {
@@ -1256,6 +1258,15 @@
       "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=4&rangeStart=1372&rangeEnd=1418"
     },
     {
+      "bookmarkId": "35679932_4_7279-7323",
+      "chapterUid": 4,
+      "range": "7279-7323",
+      "markText": "假设它未曾发生空间位移，如果它要抵达未来，势必此时还在这里，因为只有经过现在才能去往未来",
+      "totalCount": 216,
+      "appLink": "weread://bestbookmark?bookId=35679932&chapterUid=4&rangeStart=7279&rangeEnd=7323",
+      "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=4&rangeStart=7279&rangeEnd=7323"
+    },
+    {
       "bookmarkId": "35679932_4_2525-2557",
       "chapterUid": 4,
       "range": "2525-2557",
@@ -1263,15 +1274,6 @@
       "totalCount": 204,
       "appLink": "weread://bestbookmark?bookId=35679932&chapterUid=4&rangeStart=2525&rangeEnd=2557",
       "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=4&rangeStart=2525&rangeEnd=2557"
-    },
-    {
-      "bookmarkId": "35679932_4_7279-7323",
-      "chapterUid": 4,
-      "range": "7279-7323",
-      "markText": "假设它未曾发生空间位移，如果它要抵达未来，势必此时还在这里，因为只有经过现在才能去往未来",
-      "totalCount": 198,
-      "appLink": "weread://bestbookmark?bookId=35679932&chapterUid=4&rangeStart=7279&rangeEnd=7323",
-      "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=4&rangeStart=7279&rangeEnd=7323"
     },
     {
       "bookmarkId": "35679932_4_1010-1028",
