@@ -12,19 +12,19 @@
     "isbn": "9787513350068",
     "wordCount": 0,
     "newRating": 782,
-    "newRatingCount": 4065,
+    "newRatingCount": 4066,
     "newRatingDetail": {
-      "good": 3112,
+      "good": 3113,
       "fair": 803,
       "poor": 150,
-      "recent": 31,
+      "recent": 32,
       "deepV": 1155,
       "myRating": "",
       "title": "值得一读"
     },
     "appLink": "weread://reading?bId=3300054893",
     "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230",
-    "lastSync": "2026-12-08T05:31:02Z",
+    "lastSync": "2026-12-09T02:13:52Z",
     "readingProgress": "15%",
     "readingTime": "0分钟",
     "finishedDate": "",
@@ -482,7 +482,7 @@
       "chapterUid": 7,
       "range": "9749-9814",
       "markText": "成瘾的最大风险因素之一是成瘾物质容易获取。当某一种东西更容易获得时，我们也更有可能使用这种东西。在使用的过程中，我们很可能会上瘾。",
-      "totalCount": 2842,
+      "totalCount": 2856,
       "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=7&rangeStart=9749&rangeEnd=9814",
       "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=7&rangeStart=9749&rangeEnd=9814"
     },
@@ -532,6 +532,15 @@
       "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=9&rangeStart=6642&rangeEnd=6683"
     },
     {
+      "bookmarkId": "3300054893_7_16067-16121",
+      "chapterUid": 7,
+      "range": "16067-16121",
+      "markText": "人类是群居动物。当我们在网上看到其他人以某种方式行事时，这些行为似乎就有了“正常性”，因为其他人都在这样做。",
+      "totalCount": 1887,
+      "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=7&rangeStart=16067&rangeEnd=16121",
+      "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=7&rangeStart=16067&rangeEnd=16121"
+    },
+    {
       "bookmarkId": "3300054893_5_1176-1257",
       "chapterUid": 5,
       "range": "1176-1257",
@@ -539,15 +548,6 @@
       "totalCount": 1872,
       "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=5&rangeStart=1176&rangeEnd=1257",
       "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=5&rangeStart=1176&rangeEnd=1257"
-    },
-    {
-      "bookmarkId": "3300054893_7_16067-16121",
-      "chapterUid": 7,
-      "range": "16067-16121",
-      "markText": "人类是群居动物。当我们在网上看到其他人以某种方式行事时，这些行为似乎就有了“正常性”，因为其他人都在这样做。",
-      "totalCount": 1870,
-      "appLink": "weread://bestbookmark?bookId=3300054893&chapterUid=7&rangeStart=16067&rangeEnd=16121",
-      "webLink": "https://weread.qq.com/web/reader/9e8321b0813ab7bf1g013230?chapterUid=7&rangeStart=16067&rangeEnd=16121"
     },
     {
       "bookmarkId": "3300054893_8_4444-4521",
