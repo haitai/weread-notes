@@ -12,26 +12,28 @@
     "isbn": "9787220118906",
     "wordCount": 0,
     "newRating": 903,
-    "newRatingCount": 15093,
+    "newRatingCount": 15094,
     "newRatingDetail": {
-      "good": 13905,
+      "good": 13906,
       "fair": 1031,
       "poor": 157,
-      "recent": 127,
+      "recent": 125,
       "deepV": 2248,
       "myRating": "",
       "title": "神作"
     },
     "appLink": "weread://reading?bId=38585704",
     "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355",
-    "lastSync": "2026-12-10T07:19:30Z",
+    "lastSync": "2026-12-11T08:17:05Z",
     "readingProgress": "12%",
     "readingTime": "0分钟",
     "finishedDate": "",
     "noteCount": 1,
     "reviewCount": 0,
     "bookmarkCount": 0,
-    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5"
+    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5",
+    "coverDownloaded": true,
+    "localCover": "data/文学/桶川跟踪狂杀人事件_5704/38585704.jpg"
   },
   "chapters": [
     {
@@ -344,7 +346,7 @@
       "chapterUid": 34,
       "range": "1871-1933",
       "markText": "诗织的命案发生后刚好第三年的秋天，我的女儿过世了。一场突来的事故结束了她的一生。我在工作中接到消息，甚至无法见死去的她一面。",
-      "totalCount": 4872,
+      "totalCount": 4886,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=34&rangeStart=1871&rangeEnd=1933",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=34&rangeStart=1871&rangeEnd=1933"
     },
@@ -389,7 +391,7 @@
       "chapterUid": 41,
       "range": "20418-20504",
       "markText": "我听着渡边的话，手机用力按在耳朵上，按到耳朵几乎发痛了。脑袋一片空白，空白的脑袋里，“拍到了”这三个字就像彩纸般漫天飞舞。拍到了拍到了拍到了拍到了拍到了拍到了拍到了拍到了！",
-      "totalCount": 4046,
+      "totalCount": 4060,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=41&rangeStart=20418&rangeEnd=20504",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=41&rangeStart=20418&rangeEnd=20504"
     },
@@ -416,7 +418,7 @@
       "chapterUid": 38,
       "range": "7722-7767",
       "markText": "如果被害人有任何过错，他们唯一的错，就是相信这个“社会”是安全的，在那一瞬间身在那个地点。",
-      "totalCount": 3408,
+      "totalCount": 3424,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=38&rangeStart=7722&rangeEnd=7767",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=38&rangeStart=7722&rangeEnd=7767"
     },
@@ -470,7 +472,7 @@
       "chapterUid": 47,
       "range": "23425-23510",
       "markText": "案发后一年的时候，诗织的父母收到了一张明信片。寄件人是诗织，无人预期的诗织来信。那是十六年前，年幼的诗织与家人一同参加筑波科学万国博览会时，在那里写给未来的自己的明信片。",
-      "totalCount": 2862,
+      "totalCount": 2898,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=47&rangeStart=23425&rangeEnd=23510",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=47&rangeStart=23425&rangeEnd=23510"
     }
