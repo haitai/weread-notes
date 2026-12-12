@@ -11,27 +11,29 @@
     "publishTime": "2025-10-01 00:00:00",
     "isbn": "",
     "wordCount": 0,
-    "newRating": 841,
-    "newRatingCount": 44,
+    "newRating": 824,
+    "newRatingCount": 45,
     "newRatingDetail": {
       "good": 34,
       "fair": 7,
-      "poor": 3,
-      "recent": 3,
-      "deepV": 7,
+      "poor": 4,
+      "recent": 4,
+      "deepV": 8,
       "myRating": "",
       "title": ""
     },
     "appLink": "weread://reading?bId=3300184004",
     "webLink": "https://weread.qq.com/web/reader/12832510813abae60g014a96",
-    "lastSync": "2026-12-11T08:52:27Z",
+    "lastSync": "2026-12-12T08:30:29Z",
     "readingProgress": "100%",
     "readingTime": "0分钟",
     "finishedDate": "2026-02-11",
     "noteCount": 0,
     "reviewCount": 1,
     "bookmarkCount": 0,
-    "contentHash": "8eb40a014395c5d32c343ebb3bfb467d23064ea9c0b7d14d83666c5fa6a7ea0b"
+    "contentHash": "8eb40a014395c5d32c343ebb3bfb467d23064ea9c0b7d14d83666c5fa6a7ea0b",
+    "coverDownloaded": true,
+    "localCover": "data/文学/水浒传（金圣叹点评经典版）_4004/3300184004.jpg"
   },
   "chapters": [
     {
