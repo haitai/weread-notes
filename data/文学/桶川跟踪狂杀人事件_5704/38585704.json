@@ -12,26 +12,28 @@
     "isbn": "9787220118906",
     "wordCount": 0,
     "newRating": 903,
-    "newRatingCount": 15125,
+    "newRatingCount": 15132,
     "newRatingDetail": {
-      "good": 13935,
-      "fair": 1033,
+      "good": 13941,
+      "fair": 1034,
       "poor": 157,
-      "recent": 131,
-      "deepV": 2263,
+      "recent": 126,
+      "deepV": 2265,
       "myRating": "",
       "title": "神作"
     },
     "appLink": "weread://reading?bId=38585704",
     "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355",
-    "lastSync": "2026-12-18T21:33:59Z",
+    "lastSync": "2026-12-19T20:00:09Z",
     "readingProgress": "12%",
     "readingTime": "0分钟",
     "finishedDate": "",
     "noteCount": 1,
     "reviewCount": 0,
     "bookmarkCount": 0,
-    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5"
+    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5",
+    "coverDownloaded": true,
+    "localCover": "data/文学/桶川跟踪狂杀人事件_5704/38585704.jpg"
   },
   "chapters": [
     {
@@ -299,7 +301,7 @@
       "chapterUid": 43,
       "range": "16086-16192",
       "markText": "我的眼睛盯在那个人身上，惊讶得腿都快软了。 来人不是小松和人，也不是持刀的肥胖男子。 而是猪野诗织。",
-      "totalCount": 8658,
+      "totalCount": 8676,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=43&rangeStart=16086&rangeEnd=16192",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=43&rangeStart=16086&rangeEnd=16192"
     },
@@ -344,7 +346,7 @@
       "chapterUid": 34,
       "range": "1871-1933",
       "markText": "诗织的命案发生后刚好第三年的秋天，我的女儿过世了。一场突来的事故结束了她的一生。我在工作中接到消息，甚至无法见死去的她一面。",
-      "totalCount": 4914,
+      "totalCount": 4928,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=34&rangeStart=1871&rangeEnd=1933",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=34&rangeStart=1871&rangeEnd=1933"
     },
@@ -353,7 +355,7 @@
       "chapterUid": 32,
       "range": "2467-2494",
       "markText": "最后，比什么都更重要的是，愿诗织小姐在天之灵能够安息。",
-      "totalCount": 4704,
+      "totalCount": 4736,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=32&rangeStart=2467&rangeEnd=2494",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=32&rangeStart=2467&rangeEnd=2494"
     },
@@ -425,7 +427,7 @@
       "chapterUid": 39,
       "range": "20176-20228",
       "markText": "次日二十四日，父亲急忙带着信件去警署求助，然而负责的刑警却只是笑着说：“这纸质很不错呢，做得很用心嘛。”",
-      "totalCount": 3311,
+      "totalCount": 3322,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=39&rangeStart=20176&rangeEnd=20228",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=39&rangeStart=20176&rangeEnd=20228"
     },
