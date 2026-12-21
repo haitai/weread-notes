@@ -12,26 +12,28 @@
     "isbn": "9787220118906",
     "wordCount": 0,
     "newRating": 903,
-    "newRatingCount": 15142,
+    "newRatingCount": 15145,
     "newRatingDetail": {
-      "good": 13950,
+      "good": 13953,
       "fair": 1035,
       "poor": 157,
-      "recent": 131,
-      "deepV": 2269,
+      "recent": 129,
+      "deepV": 2270,
       "myRating": "",
       "title": "神作"
     },
     "appLink": "weread://reading?bId=38585704",
     "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355",
-    "lastSync": "2026-12-20T21:03:44Z",
+    "lastSync": "2026-12-21T23:22:22Z",
     "readingProgress": "12%",
     "readingTime": "0分钟",
     "finishedDate": "",
     "noteCount": 1,
     "reviewCount": 0,
     "bookmarkCount": 0,
-    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5"
+    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5",
+    "coverDownloaded": true,
+    "localCover": "data/文学/桶川跟踪狂杀人事件_5704/38585704.jpg"
   },
   "chapters": [
     {
@@ -335,7 +337,7 @@
       "chapterUid": 38,
       "range": "1628-1653",
       "markText": "开端总是手机。对社会记者来说，手机就像恐怖的项圈。",
-      "totalCount": 4953,
+      "totalCount": 4979,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=38&rangeStart=1628&rangeEnd=1653",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=38&rangeStart=1628&rangeEnd=1653"
     },
@@ -371,7 +373,7 @@
       "chapterUid": 34,
       "range": "2454-2481",
       "markText": "我为小女取的名字、往后再也无法呼唤的名字，叫作清水梓。",
-      "totalCount": 4266,
+      "totalCount": 4248,
       "appLink": "weread://bestbookmark?bookId=38585704&chapterUid=34&rangeStart=2454&rangeEnd=2481",
       "webLink": "https://weread.qq.com/web/reader/63332500724cc5686333355?chapterUid=34&rangeStart=2454&rangeEnd=2481"
     },
