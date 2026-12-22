@@ -17,14 +17,14 @@
       "good": 1216,
       "fair": 64,
       "poor": 13,
-      "recent": 29,
+      "recent": 27,
       "deepV": 483,
       "myRating": "",
       "title": "神作"
     },
     "appLink": "weread://reading?bId=35679932",
     "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb",
-    "lastSync": "2026-12-21T23:21:52Z",
+    "lastSync": "2026-12-22T21:44:20Z",
     "readingProgress": "3%",
     "readingTime": "0分钟",
     "finishedDate": "",
@@ -1339,13 +1339,13 @@
       "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=10&rangeStart=5981&rangeEnd=5999"
     },
     {
-      "bookmarkId": "35679932_4_2411-2423",
+      "bookmarkId": "35679932_4_7108-7135",
       "chapterUid": 4,
-      "range": "2411-2423",
-      "markText": "时间只是空间的一种形式。",
-      "totalCount": 168,
-      "appLink": "weread://bestbookmark?bookId=35679932&chapterUid=4&rangeStart=2411&rangeEnd=2423",
-      "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=4&rangeStart=2411&rangeEnd=2423"
+      "range": "7108-7135",
+      "markText": "“可能是未来，也可能是过去——我不敢肯定是哪个方向。”",
+      "totalCount": 169,
+      "appLink": "weread://bestbookmark?bookId=35679932&chapterUid=4&rangeStart=7108&rangeEnd=7135",
+      "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=4&rangeStart=7108&rangeEnd=7135"
     }
   ],
   "readProgress": {
