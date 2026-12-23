@@ -12,26 +12,28 @@
     "isbn": "",
     "wordCount": 0,
     "newRating": 937,
-    "newRatingCount": 1293,
+    "newRatingCount": 1294,
     "newRatingDetail": {
-      "good": 1216,
+      "good": 1217,
       "fair": 64,
       "poor": 13,
-      "recent": 27,
+      "recent": 28,
       "deepV": 483,
       "myRating": "",
       "title": "神作"
     },
     "appLink": "weread://reading?bId=35679932",
     "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb",
-    "lastSync": "2026-12-22T22:43:21Z",
+    "lastSync": "2026-12-23T21:42:31Z",
     "readingProgress": "3%",
     "readingTime": "0分钟",
     "finishedDate": "",
     "noteCount": 1,
     "reviewCount": 0,
     "bookmarkCount": 0,
-    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5"
+    "contentHash": "1554c478c4d830556818bf61ed9916fa8929ea43c180cd5641446ad6dd2c3ec5",
+    "coverDownloaded": true,
+    "localCover": "data/精品小说/“科幻之父”威尔斯经典三部曲（果麦经典）_9932/35679932.jpg"
   },
   "chapters": [
     {
@@ -1206,7 +1208,7 @@
       "chapterUid": 4,
       "range": "2312-2344",
       "markText": "这一切显然都是固定不变的片段，可谓是一个人四维存在的三维化表现。",
-      "totalCount": 360,
+      "totalCount": 378,
       "appLink": "weread://bestbookmark?bookId=35679932&chapterUid=4&rangeStart=2312&rangeEnd=2344",
       "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=4&rangeStart=2312&rangeEnd=2344"
     },
@@ -1292,6 +1294,15 @@
       "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=4&rangeStart=3059&rangeEnd=3083"
     },
     {
+      "bookmarkId": "35679932_8_6619-6681",
+      "chapterUid": 8,
+      "range": "6619-6681",
+      "markText": "他们整日或是嬉闹玩耍，或是在河里沐浴，或是半推半就地谈情说爱，或是吃水果和睡觉。我真不明白，他们究竟如何维持这样的生活状态。",
+      "totalCount": 192,
+      "appLink": "weread://bestbookmark?bookId=35679932&chapterUid=8&rangeStart=6619&rangeEnd=6681",
+      "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=8&rangeStart=6619&rangeEnd=6681"
+    },
+    {
       "bookmarkId": "35679932_4_3154-3204",
       "chapterUid": 4,
       "range": "3154-3204",
@@ -1317,15 +1328,6 @@
       "totalCount": 180,
       "appLink": "weread://bestbookmark?bookId=35679932&chapterUid=11&rangeStart=5435&rangeEnd=5478",
       "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=11&rangeStart=5435&rangeEnd=5478"
-    },
-    {
-      "bookmarkId": "35679932_8_6619-6681",
-      "chapterUid": 8,
-      "range": "6619-6681",
-      "markText": "他们整日或是嬉闹玩耍，或是在河里沐浴，或是半推半就地谈情说爱，或是吃水果和睡觉。我真不明白，他们究竟如何维持这样的生活状态。",
-      "totalCount": 176,
-      "appLink": "weread://bestbookmark?bookId=35679932&chapterUid=8&rangeStart=6619&rangeEnd=6681",
-      "webLink": "https://weread.qq.com/web/reader/f3132bb072206ebcf31d6eb?chapterUid=8&rangeStart=6619&rangeEnd=6681"
     },
     {
       "bookmarkId": "35679932_10_5981-5999",
