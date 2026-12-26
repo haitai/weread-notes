@@ -14,18 +14,18 @@
     "isbn": "9787555913689",
     "wordCount": 0,
     "newRating": 850,
-    "newRatingCount": 14855,
+    "newRatingCount": 14859,
     "newRatingDetail": {
-      "good": 12695,
-      "fair": 1757,
+      "good": 12698,
+      "fair": 1758,
       "poor": 403,
-      "recent": 99,
-      "deepV": 2956,
+      "recent": 97,
+      "deepV": 2957,
       "myRating": "",
       "title": "好评如潮"
     },
     "appLink": "weread://reading?bId=924389",
-    "lastSync": "2026-12-24T21:44:36Z",
+    "lastSync": "2026-12-26T20:34:13Z",
     "readingProgress": "5%",
     "readingTime": "0分钟",
     "finishedDate": "",
@@ -39,9 +39,9 @@
   "hotBookmarks": [],
   "readProgress": {
     "chapterUid": 27,
-    "chapterOffset": 1409,
+    "chapterOffset": 1553,
     "progress": 5,
-    "updateTime": 1798096631,
+    "updateTime": 1798298279,
     "recordReadingTime": 0,
     "finishTime": ""
   }
