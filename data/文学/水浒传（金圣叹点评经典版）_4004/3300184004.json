@@ -24,16 +24,14 @@
     },
     "appLink": "weread://reading?bId=3300184004",
     "webLink": "https://weread.qq.com/web/reader/12832510813abae60g014a96",
-    "lastSync": "2026-12-30T23:22:21Z",
+    "lastSync": "2026-12-31T23:08:46Z",
     "readingProgress": "100%",
     "readingTime": "0分钟",
     "finishedDate": "2026-02-11",
     "noteCount": 0,
     "reviewCount": 1,
     "bookmarkCount": 0,
-    "contentHash": "8eb40a014395c5d32c343ebb3bfb467d23064ea9c0b7d14d83666c5fa6a7ea0b",
-    "coverDownloaded": true,
-    "localCover": "data/文学/水浒传（金圣叹点评经典版）_4004/3300184004.jpg"
+    "contentHash": "8eb40a014395c5d32c343ebb3bfb467d23064ea9c0b7d14d83666c5fa6a7ea0b"
   },
   "chapters": [
     {
@@ -1028,6 +1026,15 @@
       "webLink": "https://weread.qq.com/web/reader/12832510813abae60g014a96?chapterUid=6&rangeStart=21023&rangeEnd=21043"
     },
     {
+      "bookmarkId": "3300184004_8_13754-13765",
+      "chapterUid": 8,
+      "range": "13754-13765",
+      "markText": "梁园虽好，不是久恋之家",
+      "totalCount": 36,
+      "appLink": "weread://bestbookmark?bookId=3300184004&chapterUid=8&rangeStart=13754&rangeEnd=13765",
+      "webLink": "https://weread.qq.com/web/reader/12832510813abae60g014a96?chapterUid=8&rangeStart=13754&rangeEnd=13765"
+    },
+    {
       "bookmarkId": "3300184004_11_5550-5583",
       "chapterUid": 11,
       "range": "5550-5583",
@@ -1080,6 +1087,15 @@
       "totalCount": 30,
       "appLink": "weread://bestbookmark?bookId=3300184004&chapterUid=4&rangeStart=716&rangeEnd=742",
       "webLink": "https://weread.qq.com/web/reader/12832510813abae60g014a96?chapterUid=4&rangeStart=716&rangeEnd=742"
+    },
+    {
+      "bookmarkId": "3300184004_8_3907-3926",
+      "chapterUid": 8,
+      "range": "3907-3926",
+      "markText": "和尚、道人好生了得，都是杀人放火的人！",
+      "totalCount": 30,
+      "appLink": "weread://bestbookmark?bookId=3300184004&chapterUid=8&rangeStart=3907&rangeEnd=3926",
+      "webLink": "https://weread.qq.com/web/reader/12832510813abae60g014a96?chapterUid=8&rangeStart=3907&rangeEnd=3926"
     },
     {
       "bookmarkId": "3300184004_5_3465-3485",
@@ -1170,24 +1186,6 @@
       "totalCount": 24,
       "appLink": "weread://bestbookmark?bookId=3300184004&chapterUid=6&rangeStart=17996&rangeEnd=18227",
       "webLink": "https://weread.qq.com/web/reader/12832510813abae60g014a96?chapterUid=6&rangeStart=17996&rangeEnd=18227"
-    },
-    {
-      "bookmarkId": "3300184004_7_5375-5398",
-      "chapterUid": 7,
-      "range": "5375-5398",
-      "markText": "盖自有“大王”二字以来，未有狼狈如斯之甚者也。",
-      "totalCount": 24,
-      "appLink": "weread://bestbookmark?bookId=3300184004&chapterUid=7&rangeStart=5375&rangeEnd=5398",
-      "webLink": "https://weread.qq.com/web/reader/12832510813abae60g014a96?chapterUid=7&rangeStart=5375&rangeEnd=5398"
-    },
-    {
-      "bookmarkId": "3300184004_4_4485-4506",
-      "chapterUid": 4,
-      "range": "4485-4506",
-      "markText": "不如做个人情，荐他去驸马王晋卿府里做个亲随",
-      "totalCount": 22,
-      "appLink": "weread://bestbookmark?bookId=3300184004&chapterUid=4&rangeStart=4485&rangeEnd=4506",
-      "webLink": "https://weread.qq.com/web/reader/12832510813abae60g014a96?chapterUid=4&rangeStart=4485&rangeEnd=4506"
     }
   ],
   "readProgress": {
